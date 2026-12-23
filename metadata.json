@@ -1,0 +1,6 @@
+{
+  "name": "Zakhrafa Keys",
+  "description": "Multilingual Arabic, English & global virtual keyboard with 30+ name decoration styles, sovereign country flags, and Gemini AI smart typing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
